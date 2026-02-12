@@ -1,0 +1,19 @@
+{
+  "name": "luau-deobfuscator",
+  "version": "1.0.0",
+  "description": "A deobfuscator tool for obfuscated Luau code",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "luau",
+    "deobfuscator",
+    "lua",
+    "roblox"
+  ],
+  "author": "",
+  "license": "MIT"
+}
